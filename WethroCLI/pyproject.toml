@@ -19,7 +19,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = " "
+Homepage = "https://github.com/SwagD15/WethroCLI "
 
 [project.scripts]
 wethro = "wethro.app:main"
+
